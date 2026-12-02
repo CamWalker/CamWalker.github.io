@@ -1,140 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cameron Walker | Portfolio</title>
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Montserrat', Arial, sans-serif;
-      background: #f7f7f7;
-      color: #222;
-      scroll-behavior: smooth;
-    }
-    header {
-      background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
-      color: #fff;
-      padding: 60px 20px 40px 20px;
-      text-align: center;
-    }
-    header img {
-      border-radius: 50%;
-      width: 120px;
-      height: 120px;
-      margin-bottom: 20px;
-      border: 4px solid #fff;
-    }
-    h1 {
-      margin: 0 0 10px 0;
-      font-size: 2.5rem;
-      font-weight: 700;
-    }
-    h2 {
-      color: #1e3c72;
-      margin-top: 40px;
-      font-size: 2rem;
-      font-weight: 700;
-    }
-    .contact {
-      margin: 20px 0 0 0;
-      font-size: 1.1rem;
-    }
-    .contact a {
-      color: #fff;
-      text-decoration: underline;
-    }
-    .scrolly-section {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      padding: 60px 20px;
-      background: #fff;
-      border-bottom: 1px solid #e0e0e0;
-      opacity: 0.2;
-      transform: translateY(60px);
-      transition: opacity 0.8s, transform 0.8s;
-    }
-    .scrolly-section.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .skills, .languages {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 20px 0;
-    }
-    .skill, .language {
-      background: #e3eafc;
-      color: #1e3c72;
-      padding: 8px 16px;
-      border-radius: 20px;
-      font-weight: 600;
-      font-size: 1rem;
-    }
-    .timeline {
-      border-left: 3px solid #2a5298;
-      margin: 40px 0 0 0;
-      padding-left: 30px;
-    }
-    .timeline-item {
-      margin-bottom: 40px;
-      position: relative;
-    }
-    .timeline-item:before {
-      content: '';
-      position: absolute;
-      left: -16px;
-      top: 0;
-      width: 16px;
-      height: 16px;
-      background: #2a5298;
-      border-radius: 50%;
-      border: 3px solid #fff;
-      box-shadow: 0 0 0 2px #2a5298;
-    }
-    .timeline-title {
-      font-weight: 700;
-      font-size: 1.2rem;
-      color: #2a5298;
-    }
-    .timeline-company {
-      font-weight: 600;
-      color: #444;
-    }
-    .timeline-date {
-      font-size: 0.95rem;
-      color: #888;
-      margin-bottom: 8px;
-    }
-    .timeline-desc {
-      margin: 8px 0 0 0;
-      color: #333;
-    }
-    @media (max-width: 700px) {
-      header {
-        padding: 40px 10px 20px 10px;
-      }
-      h1 {
-        font-size: 2rem;
-      }
-      h2 {
-        font-size: 1.3rem;
-      }
-      .scrolly-section {
-        padding: 40px 10px;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Walk with Cam is Cameron Walker’s home for apps, creative projects, and writing about ideas and beliefs.">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>Walk with Cam</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <div style="height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(90deg,#1e3c72 0%,#2a5298 100%);color:#fff;">
-    <h1 style="font-size:3rem;margin-bottom:1rem;">Under Construction</h1>
-    <p style="font-size:1.3rem;max-width:400px;text-align:center;">This portfolio site is currently being built. Please check back soon!</p>
-  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./">Walk with Cam</a>
+    <nav aria-label="Main navigation">
+      <a href="#creations">Creations</a>
+      <a href="#writing">Writing</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="site-title">
+      <h1 id="site-title">Walk with Cam</h1>
+      <p>I’m Cam. This is where I share what I’m making, what I’m thinking about, and what I believe.</p>
+    </section>
+
+    <section class="section" id="creations" aria-labelledby="creations-title">
+      <h2 class="section-label" id="creations-title">Creations</h2>
+      <article class="project project-torcherous" aria-labelledby="torcherous-title">
+        <div class="project-copy">
+          <h3 id="torcherous-title">Torcherous</h3>
+          <p>A Survivor-inspired daily challenge with timed logic, memory, and sliding tile puzzles.</p>
+          <a class="button" href="https://torcherous.com/">Play Torcherous</a>
+        </div>
+        <div class="torcherous-art">
+          <img src="./images/torcherous-icon.png" width="192" height="192" alt="">
+        </div>
+      </article>
+      <article class="project project-color-mix" aria-labelledby="project-title">
+        <div class="project-copy">
+          <h3 id="project-title">Daily Color Mix</h3>
+          <p>You get three seconds to remember a color. Then mix red, yellow, blue, and white to see how close you can get.</p>
+          <a class="button" href="./daily-color-mix/">Play Daily Color Mix</a>
+        </div>
+        <div class="color-study" aria-hidden="true">
+          <span class="color-sample"></span>
+          <span class="palette">
+            <span class="red"></span>
+            <span class="yellow"></span>
+            <span class="blue"></span>
+            <span class="white"></span>
+          </span>
+        </div>
+      </article>
+      <article class="project project-hymns" aria-labelledby="hymns-title">
+        <div class="project-copy">
+          <h3 id="hymns-title">Secrets of the Hymns</h3>
+          <p>Turn a secret message into a printable puzzle using hymn, verse, and word numbers from the 1985 English hymnal.</p>
+          <a class="button" href="https://secrets-of-the-hymns.whatiscameronsemail.chatgpt.site">Open the Clue Encoder</a>
+        </div>
+        <div class="hymns-art">
+          <img src="./images/secrets-of-the-hymns-organ-lock.png" width="416" height="416" alt="" loading="lazy">
+        </div>
+      </article>
+    </section>
+
+    <div class="lower-sections">
+      <section class="section" id="writing" aria-labelledby="writing-title">
+        <h2 class="section-label" id="writing-title">Writing</h2>
+        <p class="section-heading">Ideas I’m working through</p>
+        <p>Essays and notes on philosophy and belief are coming here.</p>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <h2 class="section-label" id="about-title">About</h2>
+        <p class="section-heading">Cameron Walker</p>
+        <p>You can also find me on Instagram at <a href="https://www.instagram.com/walk.with.cam/">@walk.with.cam</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span class="wordmark">Walk with Cam</span>
+    <a href="https://www.instagram.com/walk.with.cam/">Instagram</a>
+  </footer>
 </body>
 </html>
